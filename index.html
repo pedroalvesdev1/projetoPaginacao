@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<html>
+
+<head>
+    <!-- Diz qual "alfabeto" o site vai usar. -->
+    <meta charset="UTF-8">
+    <!-- Faz o site se adaptar ao tamanho da tela. -->
+    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <!-- Um recado especial para o navegador Internet Explorer (aquele antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <!-- Esse faz o contrário: manda o site rodar como se fosse o Internet Explorer 7 (bem antigo). -->
+    <meta http-equiv="X-UA-Compatible" content="ie=7">
+    <!-- É um resumão do site. -->
+    <meta name="description" content="">
+    <!-- Uma lista de palavras-chave para ajudar o Google a entender sobre o que é o site. -->
+    <meta name="keywords" content="">
+    <!-- Diz quem criou o site. -->
+    <meta name="author" content="Pedro Alves">
+    <!-- Um recado para os robôs do Google. -->
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="img/icone.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <title>Paginação</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <ul class="paginacao">
+            <li><a href="#">Anterior</a></li>
+            <li><a href="#">1</a></li>
+            <li><a href="#">2</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">4</a></li>
+            <li><a href="#">5</a></li>
+            <li><a href="#">6</a></li>
+            <li><a href="#">7</a></li>
+            <li><a href="#">8</a></li>
+            <li><a href="#">Próximo</a></li>
+        </ul>
+    </div>
+    <script>
+      $("li").click(function(){
+           $(this).addClass("active").siblings().removeClass("active");
+         });
+    </script>
+
+</body>
+
+</html>
